@@ -1,6 +1,6 @@
 # Neovim
 
-Requires Neovim 0.12+.
+Requires Neovim 0.12+ (0.13 recommended).
 
 ## Dependencies
 
@@ -17,18 +17,14 @@ Install the following tools and ensure they're available on `$PATH`:
 
 A [Nerd Font](https://www.nerdfonts.com/) is recommended for icons.
 
-## Tree-sitter
+## Setup
 
-Install parsers:
+Plugins are automatically installed on first launch using `vim.pack`.
+
+Install Tree-sitter parsers:
 
 ```vim
 :TSInstall python bash json yaml toml markdown markdown_inline
-```
-
-Update parsers after updating nvim-treesitter:
-
-```vim
-:TSUpdate
 ```
 
 ## Maintenance
@@ -37,6 +33,16 @@ Update Neovim plugins:
 
 ```vim
 :packupdate
+```
+
+For Neovim 0.12, use `:lua vim.pack.update()` instead.
+
+Review the changes and run `:w` to apply updates or `:q` to discard them.
+
+Update parsers after updating nvim-treesitter:
+
+```vim
+:TSUpdate
 ```
 
 Check for configuration or dependency issues:

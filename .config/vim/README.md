@@ -1,5 +1,7 @@
 # Vim
 
+Requires Vim 9.1.0327+ for XDG configuration support.
+
 ## Dependencies
 
 Install [vim-plug](https://github.com/junegunn/vim-plug) to manage plugins.
