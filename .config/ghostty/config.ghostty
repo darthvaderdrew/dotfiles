@@ -5,3 +5,7 @@ theme = Gruvbox Dark
 
 window-width = 140
 window-height = 40
+
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
