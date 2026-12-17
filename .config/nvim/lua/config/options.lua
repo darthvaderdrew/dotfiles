@@ -1,4 +1,4 @@
-local opt = vim.opt
+local opt = vim.o
 
 -- Editing
 opt.confirm = true
@@ -27,7 +27,6 @@ opt.showmode = false
 
 -- Persistence
 opt.undofile = true
-vim.g.netrw_dirhistmax = 0
 
 -- Windows
 opt.splitright = true
