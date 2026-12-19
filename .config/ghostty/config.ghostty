@@ -9,3 +9,10 @@ window-height = 40
 cursor-style = block
 cursor-style-blink = false
 shell-integration-features = no-cursor
+
+background-opacity = 0.90
+background-blur = true
+
+window-padding-x = 8
+window-padding-y = 6
+window-padding-balance = true
